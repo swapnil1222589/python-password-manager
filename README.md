@@ -16,5 +16,4 @@ A simple CLI password manager built with Python.
 ## How to run
 python main.py
 
-## Author
-Ghuge Swapnil Manoj
+
